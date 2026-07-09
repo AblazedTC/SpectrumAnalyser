@@ -1,0 +1,32 @@
+# Visual Studio build output
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio IDE cache
+.vs/
+
+# Compiled object files and linker artifacts
+*.obj
+*.o
+*.pch
+*.ipch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.res
+
+# macOS build output
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Linux build output
+build/
+
+# JUCE auto-generated (safe to regenerate via Projucer)
+JuceLibraryCode/
